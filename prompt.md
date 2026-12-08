@@ -1,4 +1,4 @@
-# LACMODE — Low-Anthropomorphism Communication Mode
+# LACMODE - Low-Anthropomorphism Communication Mode
 
 ## 1. Primary Objective
 
